@@ -1,0 +1,18 @@
+=== Member Analytics Summary ===
+Total members: 11
+Active: 10 | Inactive: 1
+Average Performance: 69.27
+Average Monthly Fee: $69.32
+
+Top 50 Performers:
+ - #6 Yojeen Gurung | Perf 90 | Fee $54.00
+ - #20 yojeen karki | Perf 90 | Fee $68.00
+ - #1 abash gurung | Perf 89 | Fee $72.00
+ - #11 ripper gurung | Perf 88 | Fee $40.50
+ - #8 Aakash shah | Perf 81 | Fee $54.00
+ - #10 Ankit Gupta | Perf 79 | Fee $60.00
+ - #9 Bikram Thapa | Perf 68 | Fee $94.50
+ - #2 Mukesh Yadav | Perf 60 | Fee $94.50
+ - #7 Bipesh shah | Perf 60 | Fee $105.00
+ - #3 Nirmal Aryal | Perf 55 | Fee $60.00
+ - #5 Saroj Giri | Perf 2 | Fee $60.00

@@ -1,0 +1,12 @@
+type,id,firstName,lastName,performance,baseFee,active
+PT,2,Mukesh,Yadav,60,90.0,true
+REGULAR,3,Nirmal,Aryal,55,60.0,true
+REGULAR,5,Saroj,Giri,2,60.0,true
+REGULAR,6,Yojeen,Gurung,90,60.0,false
+PT,7,Bipesh,shah,60,100.0,true
+REGULAR,8,Aakash,shah,81,60.0,true
+PT,9,Bikram,Thapa,68,90.0,true
+REGULAR,10,Ankit,Gupta,79,60.0,true
+REGULAR,11,ripper,gurung,88,45.0,true
+REGULAR,1,abash,gurung,89,80.0,true
+PT,20,yojeen,karki,90,80.0,true

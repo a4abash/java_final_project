@@ -1,0 +1,10 @@
+[REGULAR] #1 Abash Shah | Perf 96 | Base $60.0 | Active true | Fee $54.00
+[PT] #2 Mukesh Yadav | Perf 82 | Base $90.0 | Active true | Fee $76.50
+[REGULAR] #3 Nirmal Aryal | Perf 55 | Base $60.0 | Active true | Fee $60.00
+[PT] #4 Anup Bhatta | Perf 74 | Base $95.0 | Active true | Fee $99.75
+[REGULAR] #5 Saroj Giri | Perf 88 | Base $60.0 | Active true | Fee $54.00
+[REGULAR] #6 Yojeen Gurung | Perf 40 | Base $60.0 | Active false | Fee $60.00
+[PT] #7 Bipesh shah | Perf 90 | Base $100.0 | Active true | Fee $85.00
+[REGULAR] #8 Aakash shah | Perf 81 | Base $60.0 | Active true | Fee $54.00
+[PT] #9 Bikram Thapa | Perf 68 | Base $90.0 | Active true | Fee $94.50
+[REGULAR] #10 Ankit Gupta | Perf 79 | Base $60.0 | Active true | Fee $60.00
